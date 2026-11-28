@@ -116,10 +116,8 @@ main.container {
 }
 
 .door .back {
-    background: antiquewhite;
-    /* color: antiquewhite; */
+    background: transparent;
     transform: rotateY(180deg);
-    /* overflow: hidden */
 }
 
 
