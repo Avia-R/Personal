@@ -40,26 +40,3 @@ daysArray.forEach(day => {
     grid.appendChild(item);
 });
 
-
-// const lightbox = document.getElementById('lightbox');
-// const lightboxImg = document.getElementById('lightbox-img');
-// const closeLightbox = document.getElementById('close-lightbox');
-
-// document.querySelectorAll('.picture').forEach(picture => {
-
-//     picture.addEventListener('click', () => {
-//         lightboxImg.src = picture.src;
-//         lightbox.style.display = 'flex';
-//     });
-
-// });
-
-// closeLightbox.addEventListener('click', () => {
-//     lightbox.style.display = 'none';
-// });
-
-// lightbox.addEventListener('click', (event) => {
-//     if (event.target === lightbox) {
-//         lightbox.style.display = 'none';
-//     }
-// });
