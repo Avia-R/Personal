@@ -79,7 +79,7 @@ footer {
 }
 
 /* The picture underneath the door */
-.picture {
+/*.picture {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -88,7 +88,7 @@ footer {
     border-radius: 5px;
     z-index: 0;
 }
-
+*/
 .door {
     position: absolute;
     width: 95px;
@@ -166,7 +166,7 @@ footer {
     align-items: center;
 }
 
-/* Enlarged image */
+/*
 #lightbox-img {
     max-width: 70%;
     max-height: 70%;
@@ -175,7 +175,7 @@ footer {
     border-radius: 10px;
 }
 
-/* Close button */
+
 #close-lightbox {
     position: absolute;
     top: 20px;
@@ -183,4 +183,4 @@ footer {
     color: white;
     font-size: 45px;
     cursor: pointer;
-}
+}*/
