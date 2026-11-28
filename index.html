@@ -1,24 +1,32 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html lang = "en">
 <head>
+    <script src="script.js" defer></script>
+    
     <meta charset="UTF-8">
-    <meta name ="viewport" concent="width= device-width, initial-scale=1">
+    <meta name ="viewport" content="device-width, initial-scale=1">
 
     <title>Advent calendar</title>
-    <link rel="stylesheet" href="css/styles.css" type=""text/css">
+    <link rel="stylesheet" href="css/styles.css">
 
 </head>
 
 <body>
     <header>
         <h1>Advent calendar</h1>
-        <p>well attempt</p>
+        <p>wishing you a lovely december</p>
     </header>
 
-    <p> text to check </p>
-     <footer>
-    <p>Built with mwah for my sweets</p>
-  </footer>
+    <main class="container">
+        <div class="calendar" id="grid"> 
+        </div>
+
+    </main>
+   
+     <div id="lightbox">
+    <span id="close-lightbox">&times;</span>
+    <img id="lightbox-img" src="" alt="Enlarged memory">
+</div>
 </body>
 
 </html>
