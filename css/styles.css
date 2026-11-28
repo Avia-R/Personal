@@ -22,13 +22,6 @@ header {
     text-align: center;
 }
 
-main {
-    width: 95%;
-    max-width: 1400px;
-    margin: 30px auto;
-    padding: 20px;
-}
-
 section {
     background: #fff;
     border-radius: 12px;
@@ -47,20 +40,22 @@ footer {
     margin-top: 30px;
 }
 
-.container {
+main.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 40px 30px;
     background-color: rgba(15, 23, 42, 0.2);
     border-radius: 40px;
-    width: 100%;
-    margin: 20px auto;
-    padding: 40px;
     text-align: center;
 }
 
 #grid {
     display: grid;
-    grid-template-columns: repeat(4, 110px);
+    grid-template-columns: repeat(6, 110px);
     justify-content: center;
-    gap: 35px;
+    gap: 30px;
+    width: 100%;
 }
 
 .day {
@@ -186,19 +181,27 @@ footer {
     cursor: pointer;
 }*/
 
-@media (max-width: 600px) {
+@media (max-width: 850px) {
     #grid {
-        grid-template-columns: repeat(3, 80px);
-        gap: 20px;
+        grid-template-columns: repeat(4, 110px);
+        gap: 25px;
+    }
+}
+
+@media (max-width: 550px) {
+    main.container {
+        width: 96%;
+        padding: 20px 10px;
+    }
+
+    #grid {
+        grid-template-columns: repeat(3, 85px);
+        gap: 18px;
     }
 
     .day,
     .door {
-        width: 80px;
-        height: 80px;
-    }
-
-    .container {
-        padding: 20px 10px;
+        width: 85px;
+        height: 85px;
     }
 }
