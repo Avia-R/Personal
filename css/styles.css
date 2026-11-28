@@ -50,7 +50,7 @@ footer {
     background-color: rgba(15, 23, 42, 0.2);
     border-radius: 20px;
     width: 90%;
-    max-width: 1200px;
+    max-width: 2200px;
     margin: 20px auto;
     padding: 20px;
     text-align: center;
@@ -59,14 +59,14 @@ footer {
 #grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
-    gap: 20px;
+    gap: 50px;
     justify-items: center;
 }
 
 .day {
     position: relative;
-    width: 95px;
-    height: 95px;
+    width: 110px;
+    height: 110px;
     margin: 5px;
 }
 
