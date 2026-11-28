@@ -91,8 +91,8 @@ footer {
 */
 .door {
     position: absolute;
-    width: 95px;
-    height: 95px;
+    width: 110px;
+    height: 110px;
     inset: 0;
     z-index: 2;
     transform-style: preserve-3d;
