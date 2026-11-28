@@ -35,7 +35,7 @@ daysArray.forEach(day => {
 
     door.append(front, back);
 
-    label.append(checkbox, door);
+    label.append(checkbox, door, picture);
     item.appendChild(label);
 
     grid.appendChild(item);
