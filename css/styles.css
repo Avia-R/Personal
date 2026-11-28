@@ -148,7 +148,7 @@ main.container {
 } */
 
 /* Dark overlay */
-/*
+
 #lightbox {
     display: none;
     position: fixed;
@@ -177,7 +177,7 @@ main.container {
     color: white;
     font-size: 45px;
     cursor: pointer;
-}*/
+}
 
 @media (max-width: 850px) {
     #grid {
