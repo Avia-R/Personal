@@ -28,14 +28,13 @@ daysArray.forEach(day => {
 
     const back = document.createElement('div');
     back.classList.add('back');
-
-   const picture = document.createElement('img');
-   picture.classList.add('picture');
-   picture.src = doorcontent[day % doorcontent.length];
-
-    door.append(front, back);
-
-    label.append(checkbox, door, picture);
+    
+    const picture = document.createElement('img');
+    picture.classList.add('picture');
+    picture.src = doorcontent[day % doorcontent.length];
+    
+    door.append(picture, front, back);
+    label.append(checkbox, door);
     item.appendChild(label);
 
     grid.appendChild(item);
