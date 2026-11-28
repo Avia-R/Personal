@@ -48,9 +48,9 @@ footer {
 
 .container {
     background-color: rgba(15, 23, 42, 0.2);
-    border-radius: 20px;
+    border-radius: 80px;
     width: 90%;
-    max-width: 2200px;
+    max-width: 90%;
     margin: 20px auto;
     padding: 20px;
     text-align: center;
@@ -59,7 +59,7 @@ footer {
 #grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
-    gap: 50px;
+    gap: 100px;
     justify-items: center;
 }
 
