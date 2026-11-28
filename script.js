@@ -33,8 +33,8 @@ daysArray.forEach(day => {
     picture.classList.add('picture');
     picture.src = doorcontent[day % doorcontent.length];
     
-    door.append(picture, front, back);
-    label.append(checkbox, door);
+    door.append(front, back);
+    label.append(checkbox, door,picture);
     item.appendChild(label);
 
     grid.appendChild(item);
