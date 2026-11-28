@@ -74,7 +74,7 @@ main.container {
 }
 
 /* The picture underneath the door */
-/*.picture {
+.picture {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -83,7 +83,7 @@ main.container {
     border-radius: 5px;
     z-index: 0;
 }
-*/
+
 .door {
     position: absolute;
     width: 110px;
