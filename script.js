@@ -8,7 +8,30 @@ const daysArray = [
 const grid = document.getElementById('grid');
 
 const doorcontent = [
-    "css/questionmark.jpg"
+    "css/days/day1.png",   //1
+    null, //"css/days/dayx.png",//2
+    null, //"css/days/day2.png",//3
+    null, //"css/days/dayh2.png", //4
+    null, //"css/days/bunkittyheart.png", //5
+    null,                    // 6
+    null,                    // 7
+    null, //"css/days/dayy.png", // 8
+    null,                    // 9
+    null, //"css/days/dayh.png", // 10
+    null, //"css/days/dayg.png", // 11
+    null, //a drawing // 12
+    null,                    // 13
+    null,                    // 14
+    null,                    // 15
+    null,                    // 16
+    null,                    // 17
+    null,                    // 18
+    null,                    // 19
+    null,                    // 20
+    null,                    // 21
+    null,                    // 22
+    null,                    // 23
+    null                     // 24
 ];
 daysArray.forEach(day => {
     const item = document.createElement('div');
@@ -31,7 +54,7 @@ daysArray.forEach(day => {
     
     const picture = document.createElement('img');
     picture.classList.add('picture');
-    picture.src = doorcontent[day % doorcontent.length];
+    picture.src = picture.src = doorcontent[day - 1] || "css/questionmark.jpg";
     
     door.append(front, back);
     label.append(checkbox, door,picture);
