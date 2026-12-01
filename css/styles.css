@@ -5,9 +5,9 @@
 body {
     font-family: 'Brush Script MT', cursive;
     font-size: 150%;
-    letter-spacing: 1px;
+    letter-spacing: 2px;
     margin: 0;
-    background: cornflowerblue;
+    background: rgb(200, 117, 117);
     background-image: url('ginger2.jpg');
     /*background-repeat: no-repeat;*/
     background-attachment: fixed;
