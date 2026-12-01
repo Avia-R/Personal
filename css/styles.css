@@ -116,7 +116,7 @@ main.container {
 }
 
 .door .back {
-    background: transparent;
+    background: #aa0033;
     transform: rotateY(180deg);
 }
 
