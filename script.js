@@ -9,10 +9,10 @@ const grid = document.getElementById('grid');
 
 const doorcontent = [
     "css/days/day1.png",   //1
-    null, //"css/days/dayx.png",//2
-    null, //"css/days/day2.png",//3
-    null, //"css/days/dayh2.png", //4
-    null, //"css/days/bunkittyheart.png", //5
+    "css/days/dayx.png",//2
+    "css/days/day2.png",//3
+    "css/days/dayh2.png", //4
+    "css/days/bunkittyheart.png", //5
     null, //"css/days/dayc.png,"// 6
     null,                    // 7
     null, //"css/days/dayy.png", // 8
