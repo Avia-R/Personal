@@ -13,7 +13,7 @@ const doorcontent = [
     "css/days/day2.png",//3
     "css/days/dayh2.png", //4
     "css/days/bunkittyheart.png", //5
-    null, //"css/days/dayc.png,"// 6
+    "css/days/dayc.png,"// 6
     null,                    // 7
     null, //"css/days/dayy.png", // 8
     null,                    // 9
