@@ -19,7 +19,7 @@ const doorcontent = [
     "css/days/day9.png", // 9
     "css/days/dayh.png", // 10
     null, //"css/days/dayg.png", // 11
-    null, //smt happy 4 month , // 12
+    null, //"css/days/dayann.png" , // 12
     null,                    // 13
     null,  //"css/days/snow.png", //14
     null,                    // 15
